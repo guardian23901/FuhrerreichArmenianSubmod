@@ -1,0 +1,41 @@
+ideas = {
+	country = {
+		ARM_agricultural_society = {
+			allowed = {
+				always = yes
+			}
+			cost = 150
+			picture = generic_agrarian_society
+			modifier = {
+				recruitable_population_factor = -0.05
+			}
+		}
+		ARM_legacy_of_the_genocide = {
+			allowed = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {}
+			targeted_modifier = {
+				tag = TUR
+					attack_bonus_against = 0.2
+					army_defence_against_minor_factor = 0.2
+					defense_bonus_against = 0.2
+					army_attack_against_minor_factor = 0.2
+			}
+		}
+		ARM_spirit_of_hayk = {
+			allowed = {
+				always = yes
+			}
+			cost = 20
+			picture = generic_production_bonus
+			modifier = {
+				war_support_factor = 0.20
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+		}
+	}		
+}

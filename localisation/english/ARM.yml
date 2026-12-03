@@ -1,0 +1,95 @@
+l_english:
+
+#### History
+ARM_FUHRERREICH_DESC: "The Armenian Eagle has arisen from its thousand-year slumber. Armenia has successfully fended off against its neighbours in the late in 1910s. In the recent decade, the Armenian government is currently run by Hovhannes Kajazuni under the People's Party of Armenia. With the upcoming elections of 1938, the fate of the nation is undecided as the parties race for dominance."
+
+ARM_splash_title: "The First Christian Nation"
+ARM_splash_desc: "In the aftermath of the Transcaucasian collapse in 1918, the Armenian nation has risen up from the ashes and soon came face to face with the collapsing Ottoman Empire, having lost the battles of Baghdad and Damascus. Emerging victorious in the battle of Sardarapat, Armenia then fought its neighbours Georgia and Azerbaijan to secure its territories before reaching a stalemate in 1919. In 1920, Armenia gained its western territories thanks to the signing and the ratification of the Treaty of Sevres. A decade following the Entente victory in the First World War, the fate of Armenia is uncertain as it faces several challenges, ranging from Soviet expansionism to Georgia's aggressive policies." 
+ARM_splash_option: "Arach, Hayastan!"
+
+### Country Names
+ARM_vanguardist: "Armenia"
+ARM_vanguardist_ADJ: "Armenian"
+ARM_vanguardist_DEF: "the Armenian Socialist Republic"
+ARM_collectivist: "Armenia"
+ARM_collectivist_ADJ: "Armenian"
+ARM_collectivist_DEF: "the Armenian Socialist Republic"
+ARM_libertarian_socialist: "Armenia"
+ARM_libertarian_socialist_ADJ: "Armenian"
+ARM_libertarian_socialist_DEF: "the Republic of Armenia"
+ARM_social_democrat: "Armenia"
+ARM_social_democrat_ADJ: "Armenian"
+ARM_social_democrat_DEF: "the Republic of Armenia"
+ARM_social_liberal: "Armenia"
+ARM_social_liberal_ADJ: "Armenian"
+ARM_social_liberal_DEF: "the Republic of Armenia"
+ARM_market_liberal: "Armenia"
+ARM_market_liberal_ADJ: "Armenian"
+ARM_market_liberal_DEF: "the Republic of Armenia"
+ARM_social_conservative: "Armenia"
+ARM_social_conservative_ADJ: "Armenian"
+ARM_social_conservative_DEF: "the Republic of Armenia"
+ARM_authoritarian_democrat: "Armenia"
+ARM_authoritarian_democrat_ADJ: "Armenian"
+ARM_authoritarian_democrat_DEF: "the Republic of Armenia"
+ARM_paternal_autocrat: "Armenia"
+ARM_paternal_autocrat_ADJ: "Armenian"
+ARM_paternal_autocrat_DEF: "the State of Armenia"
+ARM_national_populist: "Armenia"
+ARM_national_populist_ADJ: "Armenian"
+ARM_national_populist_DEF: "the State of Armenia"
+ARM_valkist: "Armenia"
+ARM_valkist_ADJ: "Armenia"
+ARM_valkist_DEF: "the State of Armenia"
+
+ARM_transcaucasia: "Transcaucasia"
+
+#### Political Parties
+
+ARM_vanguardist_party: "Komunistakan"
+ARM_vanguardist_party_long: "Hayastani Komunistakan Kusaktsutyun\n§gArmenian Communist Party§!"
+ARM_collectivist_party: "Komunistakan"
+ARM_collectivist_party_long: "Hayastani Komunistakan Kusaktsutyun\n§gArmenian Communist Party§!"
+ARM_libertarian_socialist_party: "Hunchaks"
+ARM_libertarian_socialist_party_long: "Social Demokrat Hunchakian Kusaktsutyun\n§gSocial Democrat Hunchakian Party§!"
+ARM_social_democrat_party: "Dashnaks"
+ARM_social_democrat_party_long: "Dashnaktsutyun\n§gArmenian Revolutionary Federation§!"
+ARM_social_liberal_party: "Populistakan"
+ARM_social_liberal_party_long: "Haykakan Populistakan Kusaktsutyun\n§gPopulist Party§!"
+ARM_market_liberal_party: "Ramgavar"
+ARM_market_liberal_party_long: "Ramgavar Azatakan Kusaktsutyun\n§gArmenian Democratic Liberal Party§!"
+ARM_social_conservative_party: "Zhoghovrdakan"
+ARM_social_conservative_party_long: "Hayastani Zhoghovrdakan Kusaktsutyun\n§gPeople's Party of Armenia§!"
+ARM_authoritarian_democrat_party: "AIM"
+ARM_authoritarian_democrat_party_long: "Azgayin Inknoroshman Miutyun\n§gUnion for National Self-Determination§!"
+ARM_paternal_autocrat_party: "HZU"
+ARM_paternal_autocrat_party_long: "Hayastani Zinvats Uzher\n§gArmenian Armed Forces§!"
+ARM_national_populist_party: "Ts'eghakront'yun"
+ARM_national_populist_party_long: "Hayastani Goyatevman Kusaktsutyun\n§gArmenian Survivalist Party§!"
+ARM_valkist_party: "Ariakan"
+ARM_valkist_party_long: "Hay Ariakan Miabanowtyan\n§gArmenian Aryan Union§!"
+
+#### Characters
+
+ARM_Garegin_Nzhdeh: "Garegin Nzhdeh"
+ARM_Drastamat_Kanayan: "Drastamat Kanayan"
+ARM_Hovhannes_Kajaznuni: "Hovhannes Kajaznuni"
+ARM_Simon_Vratsian: "Simon Vratsian"
+ARM_Avetis_Aharonian: "Avetis Aharonian"
+ARM_Anastas_Mikoyan: "Anastas Mikoyan"
+
+### Focuses
+
+kajazuni_term: "Kajazuni's Term"
+kajazuni_term_desc: "Hovhannes Kajazuni has been leading our nation since 1934 under the People's Party of Armenia with the promises of expanding our infrastructure and industrialising the countryside since we are an agricultural society."
+ARM_focus_on_industry: "Focus on the Industrial Sector"
+ARM_focus_on_industry_desc: "Much of our countryside is agrarian as our people rely on farming and husbandry. We must industrialize as soon as possible in order to catch up with the other nations in the world."
+
+### National Spirits
+
+ARM_agricultural_society: "Agrarian Society"
+ARM_agricultural_society_desc: "Much of our country's landscape remains untouched by decades of Russian expansionism as most of the populace relies on farming and agriculture. This issue needs to be dealt with immediately if we want to wield a strong army."
+ARM_legacy_of_the_genocide: "Legacy of the Armenian Genocide"
+ARM_legacy_of_the_genocide_desc: "The Armenian Genocide left 1.5 million of our people massacred under the Ottoman occupation as crimes against humanity during 1914 to 1918, when the Entente marched into the Turkish soil to defeat and dismantle the empire for good under the Treaty of Sevres. The light of our tragedy will never be forgotten again and shine on the Ottoman general, Enver Pasha."
+ARM_spirit_of_hayk: "Spirit of Hayk"
+ARM_spirit_of_hayk_desc: "The founding father of the Armenian nation, Hayk, led our people to freedom and defeated the tyrannical king of Babylon, Bel, who enslaved us into submission, with a single shot of an arrow in the mythology. His victory allowed us to thrive through centuries and our burning spirit will never die with us!"

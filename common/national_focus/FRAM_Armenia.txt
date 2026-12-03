@@ -1,0 +1,56 @@
+focus_tree = {
+	id = armenian_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 20
+			tag = ARM
+		}
+	}
+	default = no
+	focus = {
+		id = kajazuni_term
+		icon = GFX_goal_unknown
+		x = -1
+		y = -1
+		cost = 5
+		completion_reward = {
+			add_political_power = 100
+		}
+		cancel_if_invalid = no
+	}
+	focus = {
+		id = ARM_focus_1
+		icon = GFX_goal_unknown
+		x = -1
+		y = 0
+		cost = 10
+		completion_reward = {}
+		prerequisite = {
+			focus = kajazuni_term
+		}
+	}
+	focus = {
+		id = ARM_focus_on_industry
+		icon = GFX_focus_generic_industry_2
+		x = 11
+		y = -1
+		cost = 10
+		completion_reward = {
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		cancel_if_invalid = no
+	}
+	focus = {
+		id = ARM_army
+		icon = GFX_goal_unknown
+		x = 24
+		y = -1
+		cost = 10
+		completion_reward = {}
+	}
+}

@@ -1,0 +1,95 @@
+characters = {
+	ARM_Garegin_Nzhdeh = {
+		name = ARM_Garegin_Nzhdeh
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_ARM_Garegin_Nzhdeh_civilian_large"
+			}
+		}
+		country_leader = {
+			ideology = valkist_subtype
+			expire = "1965.1.1.1"
+			traits = {}
+			id = -1
+		}
+		country_leader = {
+			ideology = national_populist_subtype
+			traits = {}
+		}
+	}
+	ARM_Drastamat_Kanayan = {
+		name = ARM_Drastamat_Kanayan
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_ARM_Drastamat_Kanayan_civilian_large"
+			}
+		}
+		country_leader = {
+			ideology = paternal_autocrat_subtype
+			expire = "1965.1.1.1"
+			traits = {}
+			id = -1
+		}
+	}
+	ARM_Hovhannes_Kajaznuni = {
+		name = ARM_Hovhannes_Kajaznuni
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_ARM_Hovhannes_Kajaznuni_civilian_large"
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1965.1.1.1"
+			traits = { ARM_architect_of_the_nation }
+			id = -1
+		}
+		country_leader = {
+			ideology = market_liberal_subtype
+			traits = {}
+		}
+		country_leader = {
+			ideology = social_liberal_subtype
+			traits = {}
+		}
+	}
+	ARM_Simon_Vratsian = {
+		name = ARM_Simon_Vratsian
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_ARM_Simon_Vratsian_civilian_large"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat_subtype
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ARM_Avetis_Aharonian = {
+		name = ARM_Avetis_Aharonian
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_ARM_Simon_Vratsian_civilian_large"
+			}
+		}
+		country_leader = {
+			ideology = libertarian_socialist_subtype
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ARM_Anastas_Mikoyan = {
+		name = ARM_Anastas_Mikoyan
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_ARM_Simon_Vratsian_civilian_large"
+			}
+		}
+		country_leader = {
+			ideology = collectivist_subtype
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}
